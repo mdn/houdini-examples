@@ -23,7 +23,7 @@
 
 <article class="houdini-demo typed-om">
 
-	<p>CSS Transform property has it's own <code>CSSStyleValue</code> type: <code>CSSTransformValue</code>, and so it's subsequent values have their own type too. This is really nice because so far in javaScript, when we've wanted to modify one transform value, we've had to save and recreate a whole string if there have been multiple transform values affecting an element.</p>
+	<p>CSS Transform property has its own <code>CSSStyleValue</code> type: <code>CSSTransformValue</code>, and so its subsequent values have their own type too. This is really nice because so far in JavaScript, when we've wanted to modify one transform value, we've had to save and recreate a whole string if there have been multiple transform values affecting an element.</p>
 
 	<p>Take this CSS for example:</p>
 
@@ -31,7 +31,7 @@
   transform: rotate(25deg) scale(1.2);
 }</code></pre>
 
-	<p>If we want to change the rotate value we have to remember the scale value, so if we reset the transform it stays scaled at 1.2, otherwise we loose it:</p>
+	<p>If we want to change the rotate value we have to remember the scale value, so if we reset the transform it stays scaled at 1.2, otherwise we lose it:</p>
 
 	<pre><code class="language-js">const rotate = 30;
 svgEl.style.transform = `rotate(${rotate}deg) scale(1.2)`;</code></pre>
@@ -51,7 +51,7 @@ svgEl.style.transform = `rotate(${rotate}deg) scale(1.2)`;</code></pre>
   new CSSScale(CSS.number(1.2))
 ])</code></pre>
 
-	<p>Each different transform has it's own type, which takes relevant <code>CSSNumericValue</code>s. Let's go through them.</p>
+	<p>Each different transform has its own type, which takes relevant <code>CSSNumericValue</code>s. Let's go through them.</p>
 
 	<h3><code>CSSRotate</code></h3>
 
@@ -161,7 +161,7 @@ m44: 1 */</code></pre>
 
 	<p>This can appear a little overwhelming as it's returning both the 2D matrix (a-f) and the 3D matrix (m11 - m44).</p>
 
-	<p>Now we've seen all the types, let's put them into practise with an <a href="../02example/">example in the next section</a></p>
+	<p>Now we've seen all the types, let's put them into practice with an <a href="../02example/">example in the next section</a></p>
 
 </article>
 
