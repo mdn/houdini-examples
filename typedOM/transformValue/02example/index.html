@@ -25,7 +25,7 @@
 
 	<p>Now we have all this transform power, let's use it to create an example. It is Houdini after all. How about some magical sparkles.</p>
 
-	<p>We'll create some randomised SVG images, that appear when the mouse is dragged around an area. We can do all of this within javaScript.</p>
+	<p>We'll create some randomised SVG images, that appear when the mouse is dragged around an area. We can do all of this within JavaScript.</p>
 
 	<section class="sparkleArea"></section>
 
@@ -40,7 +40,7 @@
 	overflow: hidden;
 }</code></pre>
 
-	<p>Now let's create a <code>Sparkle</code> class, which creates the image and all it's randomised <em>transforms</em>. We can create new sparkles when the mouse moves around the area.</p>
+	<p>Now let's create a <code>Sparkle</code> class, which creates the image and all its randomised <em>transforms</em>. We can create new sparkles when the mouse moves around the area.</p>
 
 	<pre><code class="language-js">class Sparkle {
 
@@ -114,7 +114,7 @@ get _scale() {
 	return svgs[pick];
 }</code></pre>
 
-	<p>And finally we need the <code>createImage()</code> method, which creates an image element, set's it's source and other attributes and applies the styles we've created with the above methods.</p>
+	<p>And finally we need the <code>createImage()</code> method, which creates an image element, sets its source and other attributes and applies the styles we've created with the above methods.</p>
 
 	<pre><code class="js language-js">createImage() {
 	const image = document.createElement('img');

@@ -58,13 +58,13 @@ await CSS.paintWorklet.addModule('header-highlight.js');</code></pre>
 
 	<p>Our paint function takes one argument (we'll look at more in due course): <code>ctx</code>. This is the 2D Rendering Context, which is a subset of the HTML5 Canvas API. It contains pretty much all the features apart from "...CanvasImageData, CanvasUserInterface, CanvasText, or CanvasTextDrawingStyles APIs..." (taken from spec <a href="https://drafts.css-houdini.org/css-paint-api-1/#2d-rendering-context">https://drafts.css-houdini.org/css-paint-api-1/#2d-rendering-context).</a> So in short we can use it to draw whatever we like as our background image.</p>
 
-	<p>The above example just simple draws a filled rectangle, you can do a lot more than that (<a href="https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API">check out the Canvas API docs</a>).</p>
+	<p>The above example simply draws a filled rectangle, you can do a lot more than that (<a href="https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API">check out the Canvas API docs</a>).</p>
 
 	<p>Let's take a look at some of the other data available to the <code>paint()</code> function. <a href="../02partTwo/">Go to Part Two</a></p>
 </article>
 
 <footer>
-	<p>Example created for MDN Docs: <a href="https://developer.mozilla.org/en-US/">See fill documentation here</a> </p>
+	<p>Example created for MDN Docs: <a href="https://developer.mozilla.org/en-US/">See full documentation here</a> </p>
 </footer>
 
 <script src="../../../sharedAssets/prism.js"></script>
